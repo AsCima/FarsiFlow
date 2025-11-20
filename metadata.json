@@ -1,0 +1,7 @@
+{
+  "name": "FarsiFlow Live Translator",
+  "description": "Real-time voice-to-voice translation from English to Persian using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
